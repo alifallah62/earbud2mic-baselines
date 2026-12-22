@@ -1,0 +1,55 @@
+# Public speech corpus (download again from openslr.org/31)
+/data/
+
+# Generated audio, recordings, RIR banks, datasets
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.mat
+audio_*/
+/recordings/
+/private/
+
+# Models and training output
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.npy
+*.npz
+runs/
+checkpoints/
+wandb/
+
+# Archives
+*.zip
+*.gz
+*.tgz
+*.tar
+*.7z
+
+# Secrets and licensed keys
+.env
+.env.*
+*.pem
+*.key
+*credential*
+*secret*
+kaggle.json
+license*.lic
+
+# Python, MATLAB, editors, OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.asv
+*.autosave
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db

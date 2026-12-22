@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+# optional: soundfile (FLAC input)
